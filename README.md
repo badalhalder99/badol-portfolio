@@ -48,7 +48,7 @@ yarn preview
 ## 📧 Contact
 
 - **Email**: badalchandrahalder99@gmail.com
-- **LinkedIn**: [linkedin.com/in/badal](https://linkedin.com/in/badal/)
+- **LinkedIn**: [linkedin.com/in/badal](https://linkedin.com/in/badol/)
 - **GitHub**: [github.com/badalhalder99](https://github.com/badalhalder99)
 - **Medium**: [@badalchandrahalder99](https://medium.com/@badalchandrahalder99)
 
