@@ -1,5 +1,7 @@
 # Badal Halder - Portfolio Website
 
+- Live Link: https://badolportfolio.vercel.app/
+
 A modern, responsive portfolio website built with React, TypeScript, and Tailwind CSS.
 
 ## 🚀 Tech Stack
